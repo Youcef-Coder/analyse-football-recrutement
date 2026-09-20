@@ -1,23 +1,24 @@
 # Analyse de recrutement football avec SQL
 
-## Description
-Ce projet vise à identifier un joueur susceptible de remplacer Kylian Mbappé à partir d'une analyse de données footballistiques.
+## Objectif
+Identifier un joueur capable de remplacer Kylian Mbappé à partir d'une base de données de joueurs FIFA.
 
-## Méthodologie
-- Préparation des données
-- Création de requêtes SQL sous Microsoft Access
-- Analyse des indicateurs de performance
-- Comparaison des candidats
-- Recommandation finale
-
-## Outil utilisé
+## Outils utilisés
 - Microsoft Access
 - SQL
 - Excel
 
-## Contenu du dépôt
-- Rapport.pdf
-- BaseDeDonnees.accdb
+## Méthodologie
+- Filtrage des joueurs selon plusieurs critères
+- Classement par note générale
+- Analyse du potentiel futur
+- Comparaison des profils retenus
+- Recommandation finale
 
-## Auteur
-Youcef Fetmouche
+## Résultat
+Après analyse, Alexander Alvarado a été identifié comme le candidat présentant le meilleur compromis entre potentiel futur, performances statistiques et coût de recrutement.
+
+## Fichiers
+- Analyse_Recrutement_Mbappe.pdf
+- Projet_Mbappe.accdb
+- Fifa.xlsx
