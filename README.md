@@ -1,25 +1,23 @@
-# analyse-football-recrutement
-Projet d'analyse de données visant à identifier un remplaçant potentiel à Kylian Mbappé à l'aide de SQL, Power BI et d'indicateurs de performance.
-# Analyse Football - Recrutement d'un remplaçant à Kylian Mbappé
+# Analyse de recrutement football avec SQL
 
 ## Description
-Ce projet a pour objectif d'identifier un joueur susceptible de remplacer Kylian Mbappé à partir d'une analyse de données footballistiques.
+Ce projet vise à identifier un joueur susceptible de remplacer Kylian Mbappé à partir d'une analyse de données footballistiques.
 
-## Objectifs
-- Analyser les performances des joueurs.
-- Comparer les profils selon plusieurs indicateurs.
-- Sélectionner les candidats les plus pertinents.
-- Formuler une recommandation finale.
+## Méthodologie
+- Préparation des données
+- Création de requêtes SQL sous Microsoft Access
+- Analyse des indicateurs de performance
+- Comparaison des candidats
+- Recommandation finale
 
-## Outils utilisés
+## Outil utilisé
+- Microsoft Access
 - SQL
-- Power BI
 - Excel
 
 ## Contenu du dépôt
 - Rapport.pdf
-- TableauDeBord.pbix
-- Fifa.xlsx
+- BaseDeDonnees.accdb
 
 ## Auteur
 Youcef Fetmouche
