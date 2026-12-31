@@ -19,6 +19,6 @@ Identifier un joueur capable de remplacer Kylian Mbappé à partir d'une base de
 Après analyse, Alexander Alvarado a été identifié comme le candidat présentant le meilleur compromis entre potentiel futur, performances statistiques et coût de recrutement.
 
 ## Fichiers
-- Analyse_Recrutement_Mbappe.pdf
-- Projet_Mbappe.accdb
+- Analyse_Recrutement.pdf
+- Projet_Recrutement.accdb
 - Fifa.xlsx
