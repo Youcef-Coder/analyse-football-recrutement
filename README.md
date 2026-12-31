@@ -22,3 +22,4 @@ Après analyse, Alexander Alvarado a été identifié comme le candidat présent
 - Analyse_Recrutement.pdf
 - Projet_Recrutement.accdb
 - Fifa.xlsx
+- requetes.sql
